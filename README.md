@@ -10,7 +10,7 @@
 <img src="https://www.image2url.com/r2/default/gifs/1785352986913-6b243fbe-643d-4bd4-a941-f6fa976dbc0c.gif" alt="Cat GIF" width="15%"/>
 
 ## LeetCode Stats
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Sanju2005?theme=dark&ext=heatmap)](https://leetcode.com/u/rajganatra10/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Sanju2005?theme=dark&ext=heatmap)](https://leetcode.com/u/Sanju2005/)
 
 <!--
 **Raj-Ganatra/Raj-Ganatra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
