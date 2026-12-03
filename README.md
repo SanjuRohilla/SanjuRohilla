@@ -1,13 +1,14 @@
 <!-- <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Sanju%20Rohilla&fontSize=20&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Developer%20%7C%20Data%20Analyst&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
+
+
+<!-- <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" alt="Banner" width="100%" /> -->
+<img src="https://www.image2url.com/r2/default/gifs/1785352986913-6b243fbe-643d-4bd4-a941-f6fa976dbc0c.gif" alt="Cat GIF" width="15%"/>
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=SanjuRohilla">
     <img src="https://komarev.com/ghpvc/?username=SanjuRohilla&label=Profile%20views&color=00FFFF&style=flat-square" alt="SanjuRohilla's profile views" />
   </a>
-</p> -->
-
-<!-- <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" alt="Banner" width="100%" /> -->
-<img src="https://www.image2url.com/r2/default/gifs/1785352986913-6b243fbe-643d-4bd4-a941-f6fa976dbc0c.gif" alt="Cat GIF" width="15%"/>
+</p> 
 
 ## LeetCode Stats
 [![LeetCode Stats](https://leetcard.jacoblin.cool/Sanju2005?theme=dark&ext=heatmap)](https://leetcode.com/u/Sanju2005/)
